@@ -1,0 +1,30 @@
+# Visual Studio / .NET
+.vs/
+**/bin/
+**/obj/
+*.user
+*.suo
+
+# VS Code
+.vscode/
+
+# Keil MDK generated files
+*.uvguix.*
+*.uvoptx
+*.bak
+*.dep
+*.crf
+*.d
+*.o
+*.axf
+*.hex
+*.map
+*.htm
+*.lnp
+*.lst
+firmware/stm32g431_dual_foc/MDK-ARM/FOC_DRIVER_STM32G4/
+
+# Logs and temporary files
+*.log
+*.lock
+*.tmp
