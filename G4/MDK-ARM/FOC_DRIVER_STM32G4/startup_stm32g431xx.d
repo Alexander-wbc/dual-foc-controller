@@ -1,0 +1,1 @@
+foc_driver_stm32g4\startup_stm32g431xx.o: startup_stm32g431xx.s
